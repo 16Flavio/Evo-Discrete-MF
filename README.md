@@ -2,12 +2,6 @@
 
 A high-performance Discrete Matrix Factorization solver using an evolutionary algorithm combined with localized coordinate descent. This project includes a Python implementation with a C++ extension for performance-critical operations.
 
-## Reference
-
-This code accompanies the following paper:
-
-F. Drogo, N. Gillis and A. Vandaele, "An Evolutionary Algorithm for Discrete Factorization Problems", EUSIPCO 2026, 31 Aug. - 1 Sept. 2026, Bruges, Belgium. [[pdf]](https://www.researchgate.net/publication/405046883_An_Evolutionary_Algorithm_for_Discrete_Factorization_Problems)
-
 ## Features
 
 - **Matrix Factorization Modes**:
@@ -153,6 +147,10 @@ The output file will contain:
 </table>
 
 ## Project Structure
+
+This code accompanies the following paper:
+
+F. Drogo, N. Gillis and A. Vandaele, "An Evolutionary Algorithm for Discrete Factorization Problems", EUSIPCO 2026, 31 Aug. - 1 Sept. 2026, Bruges, Belgium. [[pdf]](https://www.researchgate.net/publication/405046883_An_Evolutionary_Algorithm_for_Discrete_Factorization_Problems)
 
 ```
 Evo-Discrete-MF/
